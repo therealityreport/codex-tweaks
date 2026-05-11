@@ -1,0 +1,21 @@
+{
+  "id": "co.thomashulihan.better-browser-agent",
+  "name": "Better Browser Agent",
+  "version": "0.1.0",
+  "githubRepo": "therealityreport/codex-tweaks",
+  "description": "Custom Better Browser fork with agent inspection and extension analysis for Codex's browser side panel.",
+  "author": {
+    "name": "Thomas Hulihan"
+  },
+  "homepage": "https://github.com/therealityreport/codex-tweaks/tree/main/better-browser-agent",
+  "tags": [
+    "browser",
+    "tabs",
+    "devtools",
+    "shortcuts",
+    "agent",
+    "extensions"
+  ],
+  "scope": "main",
+  "main": "index.js"
+}

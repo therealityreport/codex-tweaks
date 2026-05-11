@@ -1,0 +1,16 @@
+{
+  "id": "co.thomas.mode-switcher",
+  "name": "Mode Switcher",
+  "version": "0.1.0",
+  "githubRepo": "therealityreport/codex-tweaks",
+  "description": "Toggle between vanilla Codex and Codex++ from the Config page. Survives codex-plusplus self-updates because it lives in the tweaks dir.",
+  "author": {
+    "name": "Thomas Hulihan"
+  },
+  "homepage": "https://github.com/therealityreport/codex-tweaks/tree/main/mode-switcher",
+  "tags": [
+    "ui",
+    "config"
+  ],
+  "scope": "both"
+}
